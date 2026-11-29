@@ -52,7 +52,7 @@ Mi foco actual está en redes, análisis de registros, seguridad defensiva e ing
 ## Formación y aprendizaje
 
 - **En curso:** Diploma de Experto en Ingeniería Inversa e Inteligencia Malware — Universidad de Málaga, en colaboración con Google.
-- **En curso:** Digital Product Manager — The Hero Camp.
+- **Formación completada:** Digital Product Manager — The Hero Camp.
 - **Formación completada:** Junior Cybersecurity Analyst Career Path — Cisco; MOOC en Ciberseguridad — Universidad de Málaga.
 - **Formación en gestión de proyectos e IA:** Google Project Management Professional Certificate y Google AI Professional Certificate.
 - **Base en negocio digital:** máster en eCommerce y Digital Business — ESIC; formación avanzada en SEO y analítica web.
