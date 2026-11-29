@@ -2,7 +2,7 @@
 
 **Entender el negocio. Explorar la tecnología. Construir soluciones.**
 
-Negocio digital · SEO y eCommerce · Producto y proyectos · IA aplicada · Ciberseguridad en formación
+Negocio digital · SEO y eCommerce · Producto y proyectos · Construcción con IA · Ciberseguridad defensiva
 
 [Málaga, España](https://egbravo.com/) · [Web y portfolio](https://egbravo.com/) · [LinkedIn](https://www.linkedin.com/in/enriquegonzalezbravo/) · [Contacto](mailto:hola@egbravo.com)
 
@@ -12,7 +12,7 @@ Llevo más de diez años trabajando en **SEO, eCommerce y negocio digital**, con
 
 Mi experiencia incluye la coordinación de iniciativas en Mayoral, el desarrollo del canal eCommerce de PROINCO y la gestión de proyectos en Avanza Comunicación. He trabajado en requisitos funcionales, priorización de mejoras, documentación y seguimiento de resultados, actuando como enlace entre negocio y equipos técnicos.
 
-Hoy desarrollo proyectos digitales y amplío mis competencias en **IA y Product Management**, mientras me especializo en **ciberseguridad mediante formación y laboratorios**. Me interesa entender el problema, contrastar hipótesis y construir una respuesta útil.
+Hoy diseño y construyo **productos, prototipos y propuestas digitales**, desde la definición del problema hasta una solución que pueda probarse. Utilizo herramientas de IA como apoyo para investigar, diseñar y desarrollar, manteniendo la revisión humana y el criterio de negocio. Al mismo tiempo, amplío mis competencias en **Product Management y ciberseguridad defensiva** mediante formación y laboratorios documentados.
 
 ## Qué aporto
 
@@ -23,16 +23,18 @@ Hoy desarrollo proyectos digitales y amplío mis competencias en **IA y Product 
 
 ## Proyectos digitales
 
-Una selección de los proyectos presentados en mi [portfolio](https://egbravo.com/#projects):
+Una selección de productos, webs y prototipos que he impulsado o construido:
 
 | Proyecto | Problema que aborda | Estado y acceso |
 | --- | --- | --- |
 | **[JOORNIFY](https://joornify.com/)** | Explorar cómo facilitar la planificación de viajes con información por destino y herramientas digitales. | Proyecto TravelTech en desarrollo. |
+| **[Kilómetro PWA](https://github.com/gonzalezbravoenrique/kilometro-pwa)** | Registrar visitas al taller, planificar revisiones y estimar presupuestos sin enviar los datos del vehículo a un servidor. | PWA instalable y repositorio público. |
+| **[Las Perseas · propuesta visual](https://github.com/gonzalezbravoenrique/lasperseas-visual-proposal)** | Mostrar de forma navegable cómo podría evolucionar la presencia digital de un alojamiento rural antes de construir la web definitiva. | Prototipo visual y repositorio público. |
 | **GELIFY** | Organizar producción, inventario, trazabilidad y documentos de heladerías artesanas. | Aplicación privada; descripción en el portfolio. |
 | **[PODIFY](https://podify.egbravo.com/)** | Facilitar el contacto y la solicitud de citas para podología a domicilio en Málaga. | Web de servicio. |
 | **[EXALCO-BIO](https://exalcobio.egbravo.com/)** | Presentar un catálogo hortofrutícola ecológico y facilitar solicitudes de oferta. | Web corporativa bilingüe. |
 
-Mi participación conecta necesidades de negocio, definición funcional y construcción de soluciones con apoyo de herramientas de IA.
+Estos proyectos conectan necesidades de negocio, definición funcional, experiencia de usuario y construcción de soluciones con apoyo de herramientas de IA.
 
 ## Laboratorios de ciberseguridad
 
