@@ -42,6 +42,7 @@ Estos repositorios recogen **prácticas educativas en entornos controlados**:
 
 | Repositorio | Contenido |
 | --- | --- |
+| [Operación Black Friday](https://github.com/gonzalezbravoenrique/blue-team-operation-black-friday) | Caso simulado de comercio electrónico de Securiters Academy. Análisis de phishing, revisión de registros de acceso y documentación de un fallo de permisos. |
 | [Incident Forensics Lab](https://github.com/gonzalezbravoenrique/incident-forensics-lab) | Recopilación de información del sistema y revisión de registros tras un incidente simulado. |
 | [Attack Analysis Lab](https://github.com/gonzalezbravoenrique/attack-analysis-lab) | Investigación de indicadores de compromiso con ANY.RUN y MITRE ATT&CK. |
 | [Incident Handling Lab](https://github.com/gonzalezbravoenrique/incident-handling-lab) | Escenarios y preguntas para practicar el proceso de respuesta ante incidentes. |
