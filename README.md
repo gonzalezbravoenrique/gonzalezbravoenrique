@@ -6,8 +6,6 @@ Negocio digital · SEO y eCommerce · Producto y proyectos · Construcción con 
 
 [Málaga, España](https://egbravo.com/) · [Web y portfolio](https://egbravo.com/) · [LinkedIn](https://www.linkedin.com/in/enriquegonzalezbravo/) · [Contacto](mailto:hola@egbravo.com)
 
-**Proyecto destacado** · [Miniagente de triaje con VirusTotal y YARA](#miniagente-de-triaje-con-virustotal-y-yara)
-
 ## Sobre mí
 
 Llevo más de diez años trabajando en **SEO, eCommerce y negocio digital**, conectando objetivos comerciales con análisis, contenidos, tecnología y equipos de distintas disciplinas.
@@ -40,23 +38,6 @@ Estos proyectos conectan necesidades de negocio, definición funcional, experien
 
 ## Laboratorios de ciberseguridad
 
-### Miniagente de triaje con VirusTotal y YARA
-
-En una práctica de **Google Threat Intelligence** del diploma de la Universidad de Málaga desarrollé un cuaderno de Python para investigar un hash, una IP o un dominio. Consulta la API v3 de VirusTotal, sigue las relaciones del indicador y revisa la configuración y el tráfico disponibles. Genera una regla YARA y un briefing ejecutivo de hasta ocho líneas.
-
-El **11 de diciembre de 2026** lo probé con un JavaScript que se distribuía como una factura de DHL. El briefing de siete líneas recoge dos resoluciones DNS y un único destino con tráfico TCP/443. La regla identifica el archivo por su tamaño y su SHA-256.
-
-<a href="https://github.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/tree/main/google-threat-intelligence/nivel-10b-miniagente#ejemplo-real-de-2026">
-  <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/main/google-threat-intelligence/nivel-10b-miniagente/visuales/detecciones-virustotal-movil.svg">
-    <img src="https://raw.githubusercontent.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/main/google-threat-intelligence/nivel-10b-miniagente/visuales/detecciones-virustotal.svg" width="640" alt="Detecciones del JavaScript en VirusTotal. De 62 motores con resultado, 19 marcaron el archivo como malicioso y 43 lo analizaron sin detectarlo. Otros 12 eran incompatibles.">
-  </picture>
-</a>
-
-[Ver el proyecto y las infografías](https://github.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/tree/main/google-threat-intelligence/nivel-10b-miniagente) · [Abrir el cuaderno](https://github.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/blob/main/google-threat-intelligence/nivel-10b-miniagente/Miniagente_GTI_2026_Enrique_Gonzalez_Bravo.ipynb) · [Ver la regla YARA](https://github.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/blob/main/google-threat-intelligence/nivel-10b-miniagente/VT_archivo_04d6bb35cef3.yar) · [Leer las cuatro limitaciones](https://github.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/blob/main/google-threat-intelligence/nivel-10b-miniagente/README.md#l%C3%ADmites-observados)
-
-### Otros laboratorios
-
 Estos repositorios recogen **prácticas educativas en entornos controlados**:
 
 | Repositorio | Contenido |
@@ -66,6 +47,7 @@ Estos repositorios recogen **prácticas educativas en entornos controlados**:
 | [Attack Analysis Lab](https://github.com/gonzalezbravoenrique/attack-analysis-lab) | Investigación de indicadores de compromiso con ANY.RUN y MITRE ATT&CK. |
 | [Incident Handling Lab](https://github.com/gonzalezbravoenrique/incident-handling-lab) | Escenarios y preguntas para practicar el proceso de respuesta ante incidentes. |
 | [Sample3 Malware Analysis](https://github.com/gonzalezbravoenrique/sample3-malware-analysis) | Análisis de una muestra DOS, detector y recuperación de archivos con comprobación de hashes. **Contiene una muestra de malware; consulta las indicaciones de seguridad del repositorio.** |
+| [Miniagente de VirusTotal](https://github.com/gonzalezbravoenrique/portfolio-malware-virustotal-google-uma/tree/main/google-threat-intelligence/nivel-10b-miniagente) | Triaje de indicadores con Python y generación de reglas YARA y resúmenes ejecutivos. |
 
 Mi foco actual está en redes, análisis de registros, seguridad defensiva e ingeniería inversa. Documento el contexto y las comprobaciones para distinguir lo observado de las hipótesis.
 
