@@ -27,6 +27,7 @@ Una selección de productos, webs y prototipos que he impulsado o construido:
 
 | Proyecto | Problema que aborda | Estado y acceso |
 | --- | --- | --- |
+| **[Arrival Pulse](https://arrivalpulse.observer/)** | Explorar el impacto turístico estimado de las llegadas aéreas, combinando datos de aviación, estadísticas públicas y visualización de indicadores. | Observatorio educativo no comercial, en producción. [Repositorio documental público](https://github.com/gonzalezbravoenrique/arrival-pulse). |
 | **[JOORNIFY](https://joornify.com/)** | Explorar cómo facilitar la planificación de viajes con información por destino y herramientas digitales. | Proyecto TravelTech en desarrollo. |
 | **[Kilómetro PWA](https://github.com/gonzalezbravoenrique/kilometro-pwa)** | Registrar visitas al taller, planificar revisiones y estimar presupuestos sin enviar los datos del vehículo a un servidor. | PWA instalable y repositorio público. |
 | **[Las Perseas · propuesta visual](https://github.com/gonzalezbravoenrique/lasperseas-visual-proposal)** | Mostrar de forma navegable cómo podría evolucionar la presencia digital de un alojamiento rural antes de construir la web definitiva. | Prototipo visual y repositorio público. |
