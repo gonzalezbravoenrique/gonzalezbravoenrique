@@ -43,6 +43,7 @@ Estos repositorios recogen **prácticas educativas en entornos controlados**:
 
 | Repositorio | Contenido |
 | --- | --- |
+| **[ondrive.bin · Análisis de malware (TFM)](https://github.com/gonzalezbravoenrique/ondrive-malware-analysis)** | Trabajo final de Ingeniería Inversa e Inteligencia Malware (UMA, Google y VirusTotal). Análisis estático y dinámico en FLARE-VM, ingeniería inversa con IDA y CodeInsight, reconstrucción del comportamiento, correlación de IoCs, MITRE ATT&CK y validación de una regla YARA. [Informe final de 12 páginas](https://github.com/gonzalezbravoenrique/ondrive-malware-analysis/blob/main/08-informe-final/TFM_ondrive_Enrique_Gonzalez_Bravo.pdf). |
 | [Operación Black Friday](https://github.com/gonzalezbravoenrique/blue-team-operation-black-friday) | Caso simulado de comercio electrónico de Securiters Academy. Análisis de phishing, revisión de registros de acceso y documentación de un fallo de permisos. |
 | [Incident Forensics Lab](https://github.com/gonzalezbravoenrique/incident-forensics-lab) | Recopilación de información del sistema y revisión de registros tras un incidente simulado. |
 | [Attack Analysis Lab](https://github.com/gonzalezbravoenrique/attack-analysis-lab) | Investigación de indicadores de compromiso con ANY.RUN y MITRE ATT&CK. |
@@ -54,7 +55,7 @@ Mi foco actual está en redes, análisis de registros, seguridad defensiva e ing
 
 ## Formación y aprendizaje
 
-- **En curso:** Diploma de Experto en Ingeniería Inversa e Inteligencia Malware — Universidad de Málaga, en colaboración con Google.
+- **Formación lectiva finalizada, evaluación pendiente:** Diploma de Experto en Ingeniería Inversa e Inteligencia Malware — Universidad de Málaga, en colaboración con Google y VirusTotal.
 - **Formación completada:** Digital Product Manager — The Hero Camp.
 - **Formación completada:** Junior Cybersecurity Analyst Career Path — Cisco; MOOC en Ciberseguridad — Universidad de Málaga.
 - **Formación en gestión de proyectos e IA:** Google Project Management Professional Certificate y Google AI Professional Certificate.
