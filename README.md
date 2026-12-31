@@ -31,7 +31,7 @@ Una selección de productos, webs y prototipos que he impulsado o construido:
 | **[JOORNIFY](https://joornify.com/)** | Explorar cómo facilitar la planificación de viajes con información por destino y herramientas digitales. | Proyecto TravelTech en desarrollo. |
 | **[Kilómetro PWA](https://github.com/gonzalezbravoenrique/kilometro-pwa)** | Registrar visitas al taller, planificar revisiones y estimar presupuestos sin enviar los datos del vehículo a un servidor. | PWA instalable y repositorio público. |
 | **[Las Perseas · propuesta visual](https://github.com/gonzalezbravoenrique/lasperseas-visual-proposal)** | Mostrar de forma navegable cómo podría evolucionar la presencia digital de un alojamiento rural antes de construir la web definitiva. | Prototipo visual y repositorio público. |
-| **GELIFY** | Organizar producción, inventario, trazabilidad y documentos de heladerías artesanas. | Aplicación privada; descripción en el portfolio. |
+| **[GELIFY](https://gelify.egbravo.com/)** | Organizar producción, inventario, trazabilidad y documentos de heladerías artesanas. | Landing pública; ERP de acceso privado. |
 | **[PODIFY](https://podify.egbravo.com/)** | Facilitar el contacto y la solicitud de citas para podología a domicilio en Málaga. | Web de servicio. |
 | **[EXALCO-BIO](https://exalcobio.egbravo.com/)** | Presentar un catálogo hortofrutícola ecológico y facilitar solicitudes de oferta. | Web corporativa bilingüe. |
 
